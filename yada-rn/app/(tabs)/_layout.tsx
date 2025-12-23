@@ -9,6 +9,10 @@ import { useColorScheme } from '@/hooks/use-color-scheme';
 export default function TabLayout() {
   const colorScheme = useColorScheme();
 
+  if (__DEV__) {
+    console.log('yellow');
+  }
+
   return (
     <Tabs
       screenOptions={{
